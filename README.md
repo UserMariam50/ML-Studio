@@ -154,6 +154,3 @@ Un graphique de **distribution des prédictions** par classe complète la compar
 
 **Meriem Nakbi** — ISIM Monastir
 
-## Licence
-
-À définir.
